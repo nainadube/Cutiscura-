@@ -95,4 +95,6 @@ This project was created as part of an academic submission to demonstrate:
 ---
 
 ## Author
+Nayna Dubey
+
 Agamya Singh Chauhan
